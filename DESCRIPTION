@@ -1,0 +1,20 @@
+Package: rhelpers
+Title: Polite Web Scraping Helpers
+Version: 1.0
+Authors@R:
+    person("Fabien", "Arriol", email = "fgithub@arriol.net", role = c("aut", "cre"))
+Description: Provides scrape_polite() to fetch static and JavaScript-rendered
+    web pages while respecting robots.txt rules, crawl delays, and retries,
+    skipping disallowed or unreachable URLs with warnings.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports:
+    httr2,
+    purrr,
+    robotstxt,
+    rvest,
+    xml2
+Depends:
+    R (>= 4.1.0)
+Config/roxygen2/version: 8.1.1
