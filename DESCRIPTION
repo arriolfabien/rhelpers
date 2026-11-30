@@ -1,11 +1,12 @@
 Package: rhelpers
-Title: Polite Web Scraping Helpers
+Title: Collection of Reusable R Helper Functions
 Version: 1.0
 Authors@R:
     person("Fabien", "Arriol", email = "fgithub@arriol.net", role = c("aut", "cre"))
-Description: Provides scrape_polite() to fetch static and JavaScript-rendered
-    web pages while respecting robots.txt rules, crawl delays, and retries,
-    skipping disallowed or unreachable URLs with warnings.
+Description: A general-purpose bundle of helper functions for recurring R workflows across projects.
+    It currently includes the following...
+        scrape_polite() to fetch static and JavaScript-rendered web pages while respecting robots.txt rules, crawl delays, and retries, skipping disallowed or unreachable URLs with warnings.
+    It is designed to expand with additional utility helpers over time.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
