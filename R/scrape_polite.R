@@ -2,6 +2,19 @@
 #'
 #' Checks `robots.txt`, enforces per-domain delays, skips disallowed or
 #' failing URLs with warnings, and returns parsed HTML or live browser objects.
+#' In any project script, keep `urls` and `live` right above the call:
+#'
+#' ```r
+#' library(rhelpers)
+#'
+#' # =========================================================================
+#' # ONLY CHANGE THESE TWO LINES BELOW ----
+#' # =========================================================================
+#' urls <- c("[https://quotes.toscrape.com/](https://quotes.toscrape.com/)")
+#' live <- FALSE # TRUE uses Brave via CHROMOTE_CHROME; FALSE uses httr2
+#' pages <- scrape_polite(urls, live = live)
+#' pages
+#' ```
 #'
 #' @param urls Character vector of target URLs.
 #' @param user_agent User-Agent string sent in requests and checked against `robots.txt`.
@@ -9,6 +22,18 @@
 #' @param live Logical; if `TRUE`, uses `rvest::read_html_live()` instead of `httr2`.
 #'
 #' @return A named list of parsed HTML objects for URLs that succeeded.
+#' @examples
+#' \dontrun{
+#' library(rhelpers)
+#'
+#' # =========================================================================
+#' # ONLY CHANGE THESE TWO LINES BELOW ----
+#' # =========================================================================
+#' urls <- c("https://quotes.toscrape.com/")
+#' live <- FALSE # TRUE uses Brave via CHROMOTE_CHROME; FALSE uses httr2
+#' pages <- scrape_polite(urls, live = live)
+#' pages
+#' }
 #' @export
 #'
 # =========================================================================

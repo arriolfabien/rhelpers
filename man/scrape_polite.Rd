@@ -26,4 +26,30 @@ A named list of parsed HTML objects for URLs that succeeded.
 \description{
 Checks \code{robots.txt}, enforces per-domain delays, skips disallowed or
 failing URLs with warnings, and returns parsed HTML or live browser objects.
+In any project script, keep \code{urls} and \code{live} right above the call:
+}
+\details{
+\if{html}{\out{<div class="sourceCode r">}}\preformatted{library(rhelpers)
+
+# =========================================================================
+# ONLY CHANGE THESE TWO LINES BELOW ----
+# =========================================================================
+urls <- c("[https://quotes.toscrape.com/](https://quotes.toscrape.com/)")
+live <- FALSE # TRUE uses Brave via CHROMOTE_CHROME; FALSE uses httr2
+pages <- scrape_polite(urls, live = live)
+pages
+}\if{html}{\out{</div>}}
+}
+\examples{
+\dontrun{
+library(rhelpers)
+
+# =========================================================================
+# ONLY CHANGE THESE TWO LINES BELOW ----
+# =========================================================================
+urls <- c("https://quotes.toscrape.com/")
+live <- FALSE # TRUE uses Brave via CHROMOTE_CHROME; FALSE uses httr2
+pages <- scrape_polite(urls, live = live)
+pages
+}
 }
